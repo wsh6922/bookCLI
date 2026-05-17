@@ -20,7 +20,7 @@ public class BookList {
 
     // 1. 오디오책 등록
     public Book addAudioBook(String author, String title, Long price, String narration) {
-        bookId++;
+        ++bookId;
         // Book book = new Book(bookId, author, title, price);
         Book book = new AudioBook(bookId, author, title, price, narration);
         bookList.add(book);
@@ -29,7 +29,7 @@ public class BookList {
 
     // 2. 전자책 등록
     public Book addEBook(String author, String title, Long price, Long fileSize) {
-        bookId++;
+        ++bookId;
         Book book = new Ebook(bookId, author, title, price, fileSize);
         bookList.add(book);
         return book;
@@ -54,6 +54,7 @@ public class BookList {
     public Book modifyBook(Long id, String author, String title, Long price) {
         // id 기반 책 검색
         Book book = findBookById(id);
+
         book.setAuthor(author);
         book.setTitle(title);
         book.setPrice(price);

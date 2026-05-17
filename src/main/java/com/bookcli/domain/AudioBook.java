@@ -25,6 +25,6 @@ public class AudioBook extends Book {
 
     @Override
     public String toString() {
-        return super.toString() + " / " + getType() + " / " + narration;
+        return super.toString() + " / " + getType() + " / " + "나레이션: " + narration;
     }
 }

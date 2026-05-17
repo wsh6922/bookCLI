@@ -1,6 +1,6 @@
 package com.bookcli.service;
 
-import com.bookcli.global.Converter;
+import com.bookcli.global.Convertor;
 import com.bookcli.domain.Book;
 
 import java.util.List;
@@ -39,7 +39,7 @@ public class BookProgram {
         String title = scanner.nextLine();
 
         System.out.print("가격: ");
-        Long price = Converter.parseToLong(scanner.nextLine());
+        Long price = Convertor.parseToLong(scanner.nextLine());
 
         System.out.print("나레이션: ");
         String narration = scanner.nextLine();
@@ -57,10 +57,10 @@ public class BookProgram {
         String title = scanner.nextLine();
 
         System.out.print("가격: ");
-        Long price = Converter.parseToLong(scanner.nextLine());
+        Long price = Convertor.parseToLong(scanner.nextLine());
 
         System.out.print("사이즈: ");
-        Long fileSize = Converter.parseToLong(scanner.nextLine());
+        Long fileSize = Convertor.parseToLong(scanner.nextLine());
 
         Long id = bookList.addEBook(author, title, price, fileSize).getId();
         System.out.println(id + "번 책이 등록되었습니다.");
@@ -80,7 +80,7 @@ public class BookProgram {
     // 책 수정 modifyBook()
     public void modifyBook() {
         System.out.print("수정할 책 번호 입력: ");
-        Long id = Converter.parseToLong(scanner.nextLine());
+        Long id = Convertor.parseToLong(scanner.nextLine());
 
         Book book = bookList.findBookById(id);
 
@@ -99,7 +99,7 @@ public class BookProgram {
 
         System.out.println("가격(기존): " + book.getPrice());
         System.out.print("수정할 책 가격 입력: ");
-        Long price = Converter.parseToLong(scanner.nextLine());
+        Long price = Convertor.parseToLong(scanner.nextLine());
 
         Long modifyId = bookList.modifyBook(id, author, title, price).getId();
         System.out.println(modifyId + "번 책이 수정되었습니다.");
@@ -108,7 +108,7 @@ public class BookProgram {
     // 책 삭제 deleteBook()
     public void deleteBook() {
         System.out.print("삭제할 책 번호 입력: ");
-        Long id = Converter.parseToLong(scanner.nextLine());
+        Long id = Convertor.parseToLong(scanner.nextLine());
 
         if (bookList.deleteBook(id)) {
             System.out.println(id + "번 책이 삭제되었습니다.");

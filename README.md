@@ -2,6 +2,13 @@
 <!--2026년 5월 15일 기준 1주차 2번째 미션-->
 
 ### 책 CLI 앱
+
+- java -version
+  - java version "21.0.9"
+- javac -version
+  - javac 21.0.9
+- 'org.springframework.boot' version '4.0.6'
+
 ### 요구사항
 - CLI 프로그램 제작 (동기 프로그램)
 - 콘솔 형태의 프로그램은 어떠한 종류라도 상관 없습니다.

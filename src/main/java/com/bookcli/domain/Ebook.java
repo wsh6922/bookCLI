@@ -25,6 +25,6 @@ public class Ebook extends Book {
 
     @Override
     public String toString() {
-        return super.toString() + " / " + getType() + " / " + fileSize;
+        return super.toString() + " / " + getType() + " / " + fileSize + "MB";
     }
 }
